@@ -1,0 +1,4 @@
+.env
+chatbot_debug.log
+chatbot.postman_collection.json
+db.sqlite3
